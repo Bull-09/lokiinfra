@@ -135,7 +135,9 @@ def project_pages(config):
             schema["image"] = [f"https://{config['DOMAIN']}/assets/projects/{g['src']}" for g in gallery]
         pages.append((url, {
             "TITLE": f"{p['title']} | {cat} Project | LOKI Infra",
-            "DESCRIPTION": p["card"],
+            "DESCRIPTION": p.get("meta_description", p["card"]),
+            "SOCIAL_IMAGE": f"assets/projects/{gallery[0]['src']}" if gallery else config["SOCIAL_IMAGE"],
+            "SOCIAL_IMAGE_ALT": gallery[0]["alt"] if gallery else config["SOCIAL_IMAGE_ALT"],
             "P_TITLE": esc(p["title"]), "P_CATEGORY": esc(cat), "P_CATEGORY_UPPER": esc(cat.upper()),
             "P_LOCATION": esc(p["location"]), "P_LEAD": esc(p["lead"]), "P_VISUAL": visual,
             "P_FACTS": "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in p["facts"]),
@@ -151,9 +153,18 @@ def project_pages(config):
     return pages
 
 
+def metadata_values(values):
+    """Escape page metadata at the HTML layout boundary."""
+    escaped = dict(values)
+    for key in ("TITLE", "DESCRIPTION", "SOCIAL_IMAGE", "SOCIAL_IMAGE_ALT"):
+        escaped[key] = html.escape(values[key], quote=True)
+    return escaped
+
 def build():
     config = json.loads((ROOT / "site.json").read_text())
     config["YEAR"] = date.today().year
+    config["SOCIAL_IMAGE"] = "assets/social-preview.jpg"
+    config["SOCIAL_IMAGE_ALT"] = "LOKI Infra construction project management, Surat, Gujarat"
     layout = (SRC / "partials" / "layout.html").read_text()
     figures = load_figures()
     if figures:
@@ -180,7 +191,7 @@ def build():
             values[f"ACTIVE_{key.upper()}"] = 'aria-current="page"' if meta.get("nav") == key else ""
         values["CONTENT"] = apply_figures(fill(body, values), figures)
         # layout: none is for standalone pages (e.g. ad landing pages) that bring their own <html>.
-        out = values["CONTENT"] if meta.get("layout") == "none" else fill(layout, values)
+        out = values["CONTENT"] if meta.get("layout") == "none" else fill(layout, metadata_values(values))
         (DIST / page.name).write_text(out)
         sitemap.append((values["SLUG"], values["UPDATED"]))
         print(f"built {page.name}")
@@ -195,7 +206,7 @@ def build():
         for key in NAV_KEYS:
             values[f"ACTIVE_{key.upper()}"] = 'aria-current="page"' if key == "projects" else ""
         values["CONTENT"] = fill(project_tpl, values)
-        (DIST / url).write_text(fill(layout, values))
+        (DIST / url).write_text(fill(layout, metadata_values(values)))
         sitemap.append((values["SLUG"], values["UPDATED"]))
     print(f"built {len(project_list)} project pages")
 

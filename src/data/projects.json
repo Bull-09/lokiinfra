@@ -4,6 +4,7 @@
     "title": "Gujarat Smart School Project",
     "category": "public",
     "art": "hospital",
+    "meta_description": "LOKI Infra redeveloped Gujarat Smart School in Limbayat, Surat, with structural repairs, waterproofing, painting, landscaping and building amenities.",
     "card": "A 12-month renovation of a working school campus: painting, waterproofing, structural repair, landscaping and new fittings.",
     "location": "Limbayat, Surat, Gujarat",
     "facts": [
@@ -101,6 +102,7 @@
     "title": "Zota Healthcare Factory and Warehouse",
     "category": "industrial",
     "art": "warehouse",
+    "meta_description": "Siddh Sai Corporation built the Zota Healthcare factory and warehouse in Surat SEZ for industrial production and storage.",
     "card": "Factory and warehouse facilities built for a pharmaceutical manufacturer inside Surat's Special Economic Zone.",
     "location": "SEZ, Surat, Gujarat",
     "facts": [
@@ -160,6 +162,7 @@
     "title": "16 Power Loom Factories, Sachin GIDC",
     "category": "industrial",
     "art": "factory",
+    "meta_description": "Siddh Sai Corporation delivered 16 power loom factories in Sachin GIDC, Surat, using repeatable construction to bring the units to production readiness.",
     "card": "Sixteen power loom factory units, Nos. 30 to 45, built for Surat's textile industry in PTO Sachin GIDC.",
     "location": "PTO, Sachin GIDC, Surat, Gujarat",
     "facts": [
@@ -219,6 +222,7 @@
     "title": "Industrial Construction, Sachin GIDC",
     "category": "industrial",
     "art": "factory",
+    "meta_description": "Siddh Sai Corporation delivered industrial buildings and civil and structural works at Sachin GIDC in Surat, Gujarat.",
     "card": "Multiple industrial construction projects delivered in one of Surat's largest industrial estates.",
     "location": "Sachin GIDC, Surat, Gujarat",
     "facts": [
@@ -270,6 +274,7 @@
     "title": "Printing Units Maintenance, Pandesara, Sachin and Kadodara",
     "category": "industrial",
     "art": "factory",
+    "meta_description": "Siddh Sai Corporation carried out civil repairs, fabrication and renovation at textile printing units in Pandesara, Sachin and Kadodara, Surat.",
     "card": "Civil repairs, fabrication and renovation keeping printing units running across three Surat industrial hubs.",
     "location": "Pandesara, Sachin and Kadodara, Surat",
     "facts": [
@@ -325,6 +330,7 @@
     "title": "Inorbit Mall, Vadodara",
     "category": "commercial",
     "art": "retail",
+    "meta_description": "Siddh Sai Corporation delivered concrete roads, plastering, false ceilings, fabrication and flooring at Inorbit Mall in Vadodara, Gujarat.",
     "card": "RCC roads, plastering, false ceilings, fabrication, putty and flooring work at one of Vadodara's best-known malls.",
     "location": "Vadodara, Gujarat",
     "facts": [
@@ -392,6 +398,7 @@
     "title": "Bus Depot Renovation, Vadodara",
     "category": "infrastructure",
     "art": "infra",
+    "meta_description": "Siddh Sai Corporation renovated the Vadodara bus depot, delivering reinforced concrete roads, structural engineering works and civil upgrades.",
     "card": "Renovation of public bus depots, including RCC roads and civil and structural engineering works.",
     "location": "Vadodara, Gujarat",
     "facts": [
@@ -447,6 +454,7 @@
     "title": "Residential Projects across 6 Vadodara Localities",
     "category": "residential",
     "art": "residential",
+    "meta_description": "Siddh Sai Corporation delivered turnkey residential construction across six Vadodara localities, including construction, finishing and handover.",
     "card": "Turnkey residential projects in Harni, Manjalpur, Atladara, Mujmahuda, Dabhoi Road and Makarpura, all on time.",
     "location": "Vadodara, Gujarat",
     "facts": [
@@ -506,6 +514,7 @@
     "title": "Bungalows and Row Houses, Surat and Vadodara",
     "category": "residential",
     "art": "residential",
+    "meta_description": "Siddh Sai Corporation built bungalows and row houses across Surat and Vadodara, Gujarat.",
     "card": "Bungalow and row-house projects, alongside commercial and industrial work, across Surat and Vadodara.",
     "location": "Surat and Vadodara, Gujarat",
     "facts": [
@@ -561,6 +570,7 @@
     "title": "Low-Rise Buildings, Lavasa City",
     "category": "residential",
     "art": "residential",
+    "meta_description": "Siddh Sai Corporation built low-rise buildings in Lavasa City, Maharashtra, with reinforced concrete roads, brickwork and tiling.",
     "card": "Low-rise buildings, RCC roads, brickwork and tiling in Lavasa's hill-city development, on lock-and-key terms.",
     "location": "Lavasa City, Maharashtra",
     "facts": [
@@ -620,6 +630,7 @@
     "title": "Waterproofing across 4 States",
     "category": "infrastructure",
     "art": "office",
+    "meta_description": "Siddh Sai Corporation delivered terrace and basement waterproofing and wall treatments across Gujarat, Maharashtra, Madhya Pradesh and Rajasthan.",
     "card": "Waterproofing projects in Gujarat, Maharashtra, Madhya Pradesh and Rajasthan.",
     "location": "Gujarat, Maharashtra, Madhya Pradesh, Rajasthan",
     "facts": [
@@ -675,6 +686,7 @@
     "title": "Electrical and Street Lighting for 4 State Utilities",
     "category": "infrastructure",
     "art": "infra",
+    "meta_description": "Siddh Sai Corporation delivered cable installation and street lighting for utilities in Gujarat, Maharashtra, Rajasthan and Madhya Pradesh.",
     "card": "Cable fitting and street lighting projects for GEB, MSEB, RVUN and MPPGCL.",
     "location": "Gujarat, Maharashtra, Rajasthan, Madhya Pradesh",
     "facts": [
@@ -730,6 +742,7 @@
     "title": "Anganwadi Buildings, Rural Madhya Pradesh",
     "category": "public",
     "art": "hospital",
+    "meta_description": "Siddh Sai Corporation delivered Anganwadi buildings and reinforced concrete mini water tanks at rural sites across Madhya Pradesh.",
     "card": "Anganwadi childcare buildings and RCC mini water tanks for gram panchayats in rural Madhya Pradesh.",
     "location": "Rural Madhya Pradesh",
     "facts": [
