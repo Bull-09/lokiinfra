@@ -82,12 +82,18 @@ p { margin: 0; }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand-mark { width: 38px; height: 38px; flex: none; }
-.mark-ink { fill: currentColor; }
-.mark-amber { fill: var(--amber); }
+.brand-mark { width: 40px; height: 40px; flex: none; }
+/* LOKI mark: the tile takes the text colour, the L is its opposite, the bars stay amber */
+.mark-tile { fill: currentColor; transition: fill .3s; }
+.mark-l { fill: var(--mark-l, #1C1C1E); transition: fill .3s; }
+.mark-bars { fill: #E8A417; }
+.site-header.is-solid, body.page-light .site-header { --mark-l: #FFFFFF; }
+.site-header.is-solid .mark-tile, body.page-light .site-header .mark-tile { fill: #1C1C1E; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-name { font-weight: 800; font-size: 1.32rem; letter-spacing: .14em; }
-.brand-sub { font-size: .58rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; opacity: .7; margin-top: 5px; }
+.brand-name { font-weight: 800; font-stretch: 112%; font-size: 1.42rem; letter-spacing: .1em; line-height: .8; }
+.brand-sub { font-size: .55rem; font-weight: 600; font-stretch: 125%; letter-spacing: .26em; text-transform: uppercase; opacity: .78; margin-top: 7px; }
+.brand-sub { white-space: nowrap; }
+@media (max-width: 420px) { .brand-sub { font-size: .5rem; letter-spacing: .16em; } }
 
 .nav { display: flex; align-items: center; gap: 30px; }
 .nav a:not(.btn) {
@@ -614,3 +620,10 @@ canvas.l3d.grabbing { cursor: grabbing; }
 .leader .portrait.has-photo::after { content: none; }
 .leader .portrait.has-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
 @media (max-width: 520px) { .leader .portrait.has-photo { min-height: 0; aspect-ratio: 4 / 5; max-height: 420px; } }
+
+/* Footer logo lock-up: tagline with the amber rule, as in the master logo */
+.footer-brand .brand-mark { width: 48px; height: 48px; }
+.footer-brand .brand-name { font-size: 1.7rem; }
+.footer-brand .brand-tag { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: .58rem; font-weight: 600; font-stretch: 120%; letter-spacing: .24em; text-transform: uppercase; color: var(--muted-light); }
+.footer-brand .brand-tag i { display: block; width: 28px; height: 2px; background: #E8A417; }
+.footer-brand .brand-tag + p { margin-top: 18px; }

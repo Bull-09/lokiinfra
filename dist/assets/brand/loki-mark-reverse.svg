@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="LOKI Infra">
+  <rect width="100" height="100" rx="11" fill="#FFFFFF"/>
+  <path d="M24 18h15v49h43v15H24z" fill="#1C1C1E"/>
+  <g fill="#E8A417"><rect x="45.5" y="48" width="8" height="13.5"/><rect x="57.75" y="37" width="8" height="24.5"/><rect x="70" y="25" width="8" height="36.5"/></g>
+</svg>
